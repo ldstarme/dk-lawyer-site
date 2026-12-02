@@ -23,6 +23,9 @@ HEAD = """<!doctype html>
 <title>{title} | 이동규 변호사의 기록</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="이동규 변호사의 기록 칼럼" href="https://dk-lawyer.co.kr/rss.xml">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="article">
@@ -167,6 +170,33 @@ def main():
     sm.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm))
     open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+
+    # rss (최근 칼럼 30편, 갱신일 순)
+    from email.utils import format_datetime
+    def rfc(d):
+        y, mo, dd = map(int, d.split("-"))
+        return format_datetime(datetime.datetime(y, mo, dd, 9, 0, tzinfo=datetime.timezone(datetime.timedelta(hours=9))))
+    items = []
+    for u, p in list(zip(urls, posts))[:30]:
+        items.append(f"""  <item>
+    <title>{html.escape(p['title'])}</title>
+    <link>{u}</link>
+    <guid isPermaLink="true">{u}</guid>
+    <description>{html.escape(p['summary'])}</description>
+    <category>{html.escape(p['category'])}</category>
+    <pubDate>{rfc(p.get('updated', p['date']))}</pubDate>
+  </item>""")
+    rss = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>이동규 변호사의 기록</title>
+  <link>{SITE}/</link>
+  <atom:link href="{SITE}/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>위솔브 법률사무소 변호사 이동규의 형사, 교통사고·보험, 부동산 법률 칼럼</description>
+  <language>ko</language>
+  <lastBuildDate>{rfc(posts[0].get('updated', posts[0]['date']))}</lastBuildDate>
+""" + "\n".join(items) + "\n</channel>\n</rss>\n"
+    open(os.path.join(ROOT, "rss.xml"), "w", encoding="utf-8").write(rss)
     print(f"{len(posts)} posts built")
 
 if __name__ == "__main__":
