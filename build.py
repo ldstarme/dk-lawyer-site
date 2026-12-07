@@ -49,7 +49,17 @@ HEAD = """<!doctype html>
 </header>
 """
 
-FOOT = """<footer class="site-foot">
+FOOT = """<section class="apply-band">
+  <div class="wrap">
+    <p class="apply-text"><b>혼자 판단하기 어려운 상황이신가요?</b><br>성함과 연락처, 간단한 상황만 남겨 주시면 변호사가 직접 연락드립니다.</p>
+    <div class="apply-btns">
+      <a class="btn btn-apply" href="/contact.html#apply">온라인 상담 신청</a>
+      <a class="btn btn-band-sub" href="tel:01091743289">긴급 전화 010-9174-3289</a>
+      <a class="btn btn-band-sub" href="https://open.kakao.com/o/sgFQW5Pe" target="_blank" rel="noopener">카카오톡 상담</a>
+    </div>
+  </div>
+</section>
+<footer class="site-foot">
   <div class="wrap">
     이동규 변호사의 기록 · 위솔브 법률사무소 변호사 이동규<br>
     서울특별시 종로구 청계천로 71 계원빌딩 10층 · 전화 02-2138-3484 · 팩스 02-2138-3486<br>
@@ -58,6 +68,26 @@ FOOT = """<footer class="site-foot">
     이 사이트는 방문 통계 확인을 위해 구글 애널리틱스(쿠키)를 사용하며, 브라우저 설정에서 쿠키 저장을 거부할 수 있습니다. · <a href="/privacy.html">개인정보 처리방침</a>
   </div>
 </footer>
+<div class="sticky-apply" id="stickyApply">
+  <div class="wrap">
+    <span class="sa-text">법률 상담이 필요하신가요?</span>
+    <a class="sa-btn sa-main" href="/contact.html#apply">온라인 상담 신청</a>
+    <a class="sa-btn" href="tel:01091743289">긴급 전화</a>
+    <a class="sa-btn sa-kakao" href="https://open.kakao.com/o/sgFQW5Pe" target="_blank" rel="noopener">카카오톡</a>
+  </div>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('stickyApply'); if(!bar||!('IntersectionObserver' in window)) return;
+  var targets=document.querySelectorAll('.apply-band, #apply, .form-embed');
+  var seen=new Set();
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+    bar.classList.toggle('sa-hide', seen.size>0);
+  });
+  targets.forEach(function(t){ io.observe(t); });
+})();
+</script>
 </body>
 </html>
 """
