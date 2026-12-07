@@ -55,7 +55,7 @@ FOOT = """<footer class="site-foot">
     서울특별시 종로구 청계천로 71 계원빌딩 10층 · 전화 02-2138-3484 · 팩스 02-2138-3486<br>
     <a href="https://blog.naver.com/dk-lawyer" target="_blank" rel="noopener">네이버 블로그</a> · <a href="https://www.lawtalk.co.kr/directory/profile/5456-이동규" target="_blank" rel="noopener">로톡</a> · <a href="https://open.kakao.com/o/sgFQW5Pe" target="_blank" rel="noopener">카카오톡 상담</a> · 긴급 상담 010-9174-3289 · <a href="/contact.html">상담 안내</a><br>
     이 사이트의 글은 일반적인 법률 정보이며 개별 사건에 대한 법률 의견이 아닙니다.<br>
-    이 사이트는 방문 통계 확인을 위해 구글 애널리틱스(쿠키)를 사용하며, 브라우저 설정에서 쿠키 저장을 거부할 수 있습니다.
+    이 사이트는 방문 통계 확인을 위해 구글 애널리틱스(쿠키)를 사용하며, 브라우저 설정에서 쿠키 저장을 거부할 수 있습니다. · <a href="/privacy.html">개인정보 처리방침</a>
   </div>
 </footer>
 </body>
@@ -139,6 +139,7 @@ def render_page(mdfile, slug, title, desc, nav):
     open(os.path.join(ROOT, slug + ".html"), "w", encoding="utf-8").write(out)
 
 def main():
+    render_page(os.path.join(ROOT, "pages", "privacy.md"), "privacy", "개인정보 처리방침", "이동규 변호사의 기록(dk-lawyer.co.kr)과 온라인 상담 신청서의 개인정보 처리방침.", "on_contact")
     render_page(os.path.join(ROOT, "pages", "cases.md"), "cases", "해결 사례", "이동규 변호사가 직접 맡아 처리한 형사·민사·부동산·교통사고 사건의 해결 사례.", "on_cases")
     posts = [parse(f) for f in glob.glob(os.path.join(SRC, "*.md"))]
     posts.sort(key=lambda p: (p.get("updated", p["date"]), p["date"]), reverse=True)
@@ -164,7 +165,7 @@ def main():
     # sitemap
     today = datetime.date.today().isoformat()
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for u, lm in [(SITE + "/", today), (SITE + "/columns/", today), (SITE + "/contact.html", today), (SITE + "/cases.html", today)] + \
+    for u, lm in [(SITE + "/", today), (SITE + "/columns/", today), (SITE + "/contact.html", today), (SITE + "/cases.html", today), (SITE + "/privacy.html", today)] + \
                  [(u, p.get("updated", p["date"])) for u, p in zip(urls, posts)]:
         sm.append(f"  <url><loc>{u}</loc><lastmod>{lm}</lastmod></url>")
     sm.append("</urlset>")
