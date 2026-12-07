@@ -31,7 +31,8 @@ HEAD = """<!doctype html>
 <meta property="og:type" content="article">
 <meta property="og:url" content="{url}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
 <link rel="stylesheet" href="/assets/style.css">
 <script type="application/ld+json">{ld}</script>
 </head>
@@ -70,10 +71,11 @@ FOOT = """<section class="apply-band">
 </footer>
 <div class="sticky-apply" id="stickyApply">
   <div class="wrap">
-    <span class="sa-text">법률 상담이 필요하신가요?</span>
+    <div class="sa-phone">긴급 상담 · 휴대폰<b>010-9174-3289</b></div>
+    <div class="sa-btns"><span class="sa-text">법률 상담이 필요하신가요?</span>
     <a class="sa-btn sa-main" href="/contact.html#apply">온라인 상담 신청</a>
     <a class="sa-btn" href="tel:01091743289">긴급 전화</a>
-    <a class="sa-btn sa-kakao" href="https://open.kakao.com/o/sgFQW5Pe" target="_blank" rel="noopener">카카오톡</a>
+    <a class="sa-btn sa-kakao" href="https://open.kakao.com/o/sgFQW5Pe" target="_blank" rel="noopener">카카오톡</a></div>
   </div>
 </div>
 <script>
@@ -188,8 +190,9 @@ def main():
 
     # home recent 3
     home = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
-    new_list = '    <ul class="post-list">\n' + "".join(li(p) for p in posts[:3]) + "    </ul>\n"
-    home = re.sub(r'    <ul class="post-list">\n.*?    </ul>\n', new_list, home, count=1, flags=re.S)
+    cards = "".join(f'''      <a class="col-card" href="/columns/{p['slug']}.html"><div class="cat">{html.escape(p['category'])}</div><div class="t">{html.escape(p['title'])}</div><div class="s">{html.escape(p['summary'])}</div><time>{kdate(p.get('updated', p['date']))}</time></a>
+''' for p in posts[:3])
+    home = re.sub(r'<!--recent:start-->.*?<!--recent:end-->', '<!--recent:start-->\n    <div class="col-cards">\n' + cards + '    </div>\n    <!--recent:end-->', home, count=1, flags=re.S)
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(home)
 
     # sitemap
