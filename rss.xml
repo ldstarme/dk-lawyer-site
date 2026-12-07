@@ -6,7 +6,15 @@
   <atom:link href="https://dk-lawyer.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>위솔브 법률사무소 변호사 이동규의 형사, 교통사고·보험, 부동산 법률 칼럼</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>세입자가 나가지 않을 때, 명도소송 : 해지 사유부터 점유이전금지가처분, 강제집행까지</title>
+    <link>https://dk-lawyer.co.kr/columns/myeongdo-sosong-jeolcha.html</link>
+    <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/myeongdo-sosong-jeolcha.html</guid>
+    <description>임대차가 끝났거나 차임이 밀렸는데 임차인이 집이나 가게를 비워 주지 않으면, 결국 명도소송(건물인도청구소송)으로 판결을 받아 강제집행을 해야 합니다. 주택은 2기, 상가는 3기의 차임이 밀리면 계약을 해지할 수 있습니다. 소송 전에 점유이전금지가처분을 해 두지 않으면 판결을 받고도 집행을 못 하는 일이 생기고, 보증금 반환과 건물 인도는 동시이행이라는 점도 처음부터 계산에 넣어야 합니다. 큰 상가라면 계약 단계에서 제소전화해를 받아 두면 소송 없이 바로 집행할 수 있습니다.</description>
+    <category>부동산</category>
+    <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>성범죄 무고, 억울하게 고소당했다면 : 혐의 대응이 먼저이고 무고죄 고소는 그다음입니다</title>
     <link>https://dk-lawyer.co.kr/columns/seongbeomjoe-mugo-daeeung.html</link>
@@ -237,14 +245,6 @@
     <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/gangje-chuhaeng-pihaeja-jinsul.html</guid>
     <description>강제추행 사건은 CCTV 같은 객관적 증거가 없는 경우가 많고, 그때는 피해자·증인의 진술이 증거가 됩니다. 피해자 진술만으로도 그 진술이 일관되고 구체적이며 피고인의 진술이 오락가락하면 유죄가 선고될 수 있습니다. 피해자든 피의자든 첫 진술의 일관성이 결과를 좌우합니다.</description>
     <category>성범죄</category>
-    <pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>전세 계약 중에 집주인이 바뀌었다면 : 보증금은 누구에게 청구하나</title>
-    <link>https://dk-lawyer.co.kr/columns/imdaein-byeongyeong-seunggye.html</link>
-    <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/imdaein-byeongyeong-seunggye.html</guid>
-    <description>대항력을 갖춘 임차인이라면 새 집주인이 임대인 지위와 보증금 반환채무를 그대로 넘겨받습니다. 다만 집이 넘어간 사실을 안 때로부터 상당한 기간 안에 이의를 제기하면 종전 집주인에게 보증금을 청구할 수 있는 길이 남습니다.</description>
-    <category>부동산</category>
     <pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
   </item>
 </channel>
