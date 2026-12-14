@@ -6,7 +6,15 @@
   <atom:link href="https://dk-lawyer.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>위솔브 법률사무소 변호사 이동규의 형사, 교통사고·보험, 부동산 법률 칼럼</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>처벌불원서, 언제 내야 효력이 있나 : 반의사불벌죄와 1심 판결 선고 전이라는 시한</title>
+    <link>https://dk-lawyer.co.kr/columns/cheobeolbulwonseo.html</link>
+    <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/cheobeolbulwonseo.html</guid>
+    <description>처벌불원서는 피해자가 가해자의 처벌을 원하지 않는다는 뜻을 수사기관이나 법원에 밝히는 서면입니다. 폭행, 협박, 명예훼손, 교통사고 치상 같은 반의사불벌죄라면 처벌불원서 한 장으로 사건이 끝나지만, 상해, 강제추행, 사기처럼 그렇지 않은 죄에서는 형을 줄이는 사정에 그칩니다. 효력이 있으려면 제1심 판결 선고 전에 피해자 본인이 내야 하고, 한 번 내면 다시 처벌을 원한다고 번복할 수 없습니다.</description>
+    <category>형사절차</category>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>세입자가 나가지 않을 때, 명도소송 : 해지 사유부터 점유이전금지가처분, 강제집행까지</title>
     <link>https://dk-lawyer.co.kr/columns/myeongdo-sosong-jeolcha.html</link>
@@ -237,14 +245,6 @@
     <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/stalking-haengwi-beomjoe.html</guid>
     <description>스토킹처벌법은 &quot;스토킹행위&quot;와 그것을 지속적·반복적으로 한 &quot;스토킹범죄&quot;를 구분합니다. 2023년 7월 개정으로 부재중 전화와 개인정보 유포 등이 스토킹행위에 추가되고 반의사불벌 조항이 삭제되었으며, 2026년 4월 대법원은 두 달 반 간격의 두 차례 미행만으로는 지속성·반복성이 인정되지 않는다고 판단했습니다. 법무부는 2026년 10월 교제폭력의 지배·통제행위를 포함하는 개정안을 제출했습니다.</description>
     <category>스토킹범죄</category>
-    <pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>강제추행, 피해자 진술만으로 유죄가 될 수 있나 : 증거의 구조와 진술의 일관성</title>
-    <link>https://dk-lawyer.co.kr/columns/gangje-chuhaeng-pihaeja-jinsul.html</link>
-    <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/gangje-chuhaeng-pihaeja-jinsul.html</guid>
-    <description>강제추행 사건은 CCTV 같은 객관적 증거가 없는 경우가 많고, 그때는 피해자·증인의 진술이 증거가 됩니다. 피해자 진술만으로도 그 진술이 일관되고 구체적이며 피고인의 진술이 오락가락하면 유죄가 선고될 수 있습니다. 피해자든 피의자든 첫 진술의 일관성이 결과를 좌우합니다.</description>
-    <category>성범죄</category>
     <pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
   </item>
 </channel>
