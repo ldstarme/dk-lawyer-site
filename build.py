@@ -123,7 +123,33 @@ def kdate(s):
     y, mo, d = s.split("-")
     return f"{y}. {int(mo)}. {int(d)}."
 
-def render_post(p):
+GROUPS = [
+    {"형사절차", "성범죄", "스토킹범죄", "사기·횡령·배임", "명예훼손"},
+    {"교통사고"},
+    {"부동산", "손해배상", "민사절차", "기업자문"},
+]
+
+def related(p, posts, n=3):
+    """같은 분야 칼럼 n편. 글마다 고르게 링크가 가도록 슬러그 순서로 다음 글들을 고른다."""
+    def pick(pool):
+        pool = sorted(pool, key=lambda q: q["slug"])
+        if not pool:
+            return []
+        i = next((k for k, q in enumerate(pool) if q["slug"] > p["slug"]), 0)
+        return (pool[i:] + pool[:i])
+    same = [q for q in posts if q["slug"] != p["slug"] and q["category"] == p["category"]]
+    out = pick(same)[:n]
+    if len(out) < n:
+        grp = next((g for g in GROUPS if p["category"] in g), {p["category"]})
+        near = [q for q in posts if q["slug"] != p["slug"] and q not in out and q["category"] in grp]
+        out += pick(near)[:n - len(out)]
+    if len(out) < n:
+        rest = [q for q in posts if q["slug"] != p["slug"] and q not in out]
+        out += pick(rest)[:n - len(out)]
+    items = "".join(f'    <li><span class="cat">{html.escape(q["category"])}</span><a href="/columns/{q["slug"]}.html">{html.escape(q["title"])}</a></li>\n' for q in out)
+    return f'<nav class="related" aria-label="함께 읽을 글">\n  <h2>함께 읽을 글</h2>\n  <ul>\n{items}  </ul>\n</nav>'
+
+def render_post(p, posts=()):
     body_html = markdown.markdown(p["body"], extensions=["tables"])
     url = f"{SITE}/columns/{p['slug']}.html"
     ld = json.dumps({
@@ -145,6 +171,7 @@ def render_post(p):
   <h1>{html.escape(p['title'])}</h1>
   <div class="summary">{html.escape(p['summary'])}</div>
   {body_html}
+  {related(p, posts)}
   {AUTHOR.format(orig=orig)}
 </article>
 """
@@ -175,7 +202,7 @@ def main():
     render_page(os.path.join(ROOT, "pages", "cases.md"), "cases", "해결 사례", "이동규 변호사가 직접 맡아 처리한 형사·민사·부동산·교통사고 사건의 해결 사례.", "on_cases")
     posts = [parse(f) for f in glob.glob(os.path.join(SRC, "*.md"))]
     posts.sort(key=lambda p: (p.get("updated", p["date"]), p["date"]), reverse=True)
-    urls = [render_post(p) for p in posts]
+    urls = [render_post(p, posts) for p in posts]
 
     # columns index
     cats = {}
