@@ -6,7 +6,15 @@
   <atom:link href="https://dk-lawyer.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>위솔브 법률사무소 변호사 이동규의 형사, 교통사고·보험, 부동산 법률 칼럼</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>스토킹 잠정조치, 접근금지 결정을 받았다면 : 긴급응급조치부터 기간, 위반 처벌, 항고까지</title>
+    <link>https://dk-lawyer.co.kr/columns/stalking-jamjeongjochi.html</link>
+    <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/stalking-jamjeongjochi.html</guid>
+    <description>스토킹 신고가 들어가면 경찰은 100미터 접근금지와 연락 금지를 바로 명하는 긴급응급조치를 할 수 있고, 법원은 접근금지, 연락 금지, 전자장치 부착, 유치장 유치까지 명하는 잠정조치를 결정할 수 있습니다. 접근금지와 연락 금지는 3개월씩 최대 9개월까지 이어질 수 있고, 어기면 그 자체로 2년 이하의 징역에 처해질 수 있습니다. 불복하려면 결정을 고지받은 날부터 7일 안에 항고해야 하지만, 항고해도 결정의 효력은 멈추지 않습니다.</description>
+    <category>스토킹범죄</category>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>처벌불원서, 언제 내야 효력이 있나 : 반의사불벌죄와 1심 판결 선고 전이라는 시한</title>
     <link>https://dk-lawyer.co.kr/columns/cheobeolbulwonseo.html</link>
@@ -237,14 +245,6 @@
     <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/jeonse-sagi-daeeung.html</guid>
     <description>등기부로 깡통전세 여부를 확인하고, 임차권등기명령과 전세보증금반환소송으로 권리를 지키며, 고소로 가담자 전원에게 책임을 묻는 순서입니다. 2026년 11월 13일부터는 전세사기특별법 시행령 개정으로 피해자에게 보증금의 3분의 1이 최소 보장됩니다.</description>
     <category>부동산</category>
-    <pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>스토킹행위와 스토킹범죄는 다릅니다 : 요건, 2023년 개정, 그리고 2026년 대법원 판결</title>
-    <link>https://dk-lawyer.co.kr/columns/stalking-haengwi-beomjoe.html</link>
-    <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/stalking-haengwi-beomjoe.html</guid>
-    <description>스토킹처벌법은 &quot;스토킹행위&quot;와 그것을 지속적·반복적으로 한 &quot;스토킹범죄&quot;를 구분합니다. 2023년 7월 개정으로 부재중 전화와 개인정보 유포 등이 스토킹행위에 추가되고 반의사불벌 조항이 삭제되었으며, 2026년 4월 대법원은 두 달 반 간격의 두 차례 미행만으로는 지속성·반복성이 인정되지 않는다고 판단했습니다. 법무부는 2026년 10월 교제폭력의 지배·통제행위를 포함하는 개정안을 제출했습니다.</description>
-    <category>스토킹범죄</category>
     <pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
   </item>
 </channel>
