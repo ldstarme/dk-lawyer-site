@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """columns/src/*.md -> columns/<slug>.html, columns/index.html, index.html 최근 칼럼, sitemap.xml
-frontmatter: title, slug, date(최초 작성), updated(갱신), category, summary, original(네이버 원문 URL, 선택)
+frontmatter: title, slug, date(최초 작성), updated(갱신), category, summary, original(네이버 원문 URL, 선택), bio(글쓴이 소개 추가 한 줄, 선택)
 """
 import re, glob, os, json, html, datetime
 import markdown
@@ -96,7 +96,7 @@ FOOT = """<section class="apply-band">
 
 AUTHOR = """<div class="author">
   <b>글쓴이 변호사 이동규</b> · 위솔브 법률사무소 파트너 변호사 · 대한변호사협회 대의원<br>
-  형사, 교통사고·보험, 부동산·임대차 사건을 직접 맡아 처리하며, 사건에서 정리한 법률 쟁점을 이곳에 기록합니다.
+  형사, 교통사고·보험, 부동산·임대차 사건을 직접 맡아 처리하며, 사건에서 정리한 법률 쟁점을 이곳에 기록합니다.{bio}
   {orig}
 </div>
 <div class="cta-box">
@@ -124,7 +124,7 @@ def kdate(s):
     return f"{y}. {int(mo)}. {int(d)}."
 
 GROUPS = [
-    {"형사절차", "성범죄", "스토킹범죄", "사기·횡령·배임", "명예훼손"},
+    {"헌법소원", "형사절차", "성범죄", "스토킹범죄", "사기·횡령·배임", "명예훼손"},
     {"교통사고"},
     {"부동산", "손해배상", "민사절차", "기업자문"},
 ]
@@ -172,7 +172,7 @@ def render_post(p, posts=()):
   <div class="summary">{html.escape(p['summary'])}</div>
   {body_html}
   {related(p, posts)}
-  {AUTHOR.format(orig=orig)}
+  {AUTHOR.format(orig=orig, bio=("<br>" + html.escape(p["bio"])) if p.get("bio") else "")}
 </article>
 """
     out += FOOT

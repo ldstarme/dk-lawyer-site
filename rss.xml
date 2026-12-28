@@ -6,7 +6,15 @@
   <atom:link href="https://dk-lawyer.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>위솔브 법률사무소 변호사 이동규의 형사, 교통사고·보험, 부동산 법률 칼럼</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>재판소원, 패소가 확정된 판결도 헌법재판소에서 다툴 수 있을까 : 청구기간 30일과 각하 사유</title>
+    <link>https://dk-lawyer.co.kr/columns/jaepansowon-cheonggu.html</link>
+    <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/jaepansowon-cheonggu.html</guid>
+    <description>2026년 3월 12일부터 법원의 확정된 재판도 헌법소원의 대상이 되었고, 12월 23일 새 제도에 따라 대법원의 재판을 취소한 첫 결정이 선고되었습니다. 다만 재판 확정일부터 30일 이내에 청구해야 하고, 상고를 거치지 않았거나 실질이 사실인정과 법률 적용을 다투는 것이면 각하됩니다. 인용되더라도 곧바로 승소하는 것은 아니며, 법원이 결정 취지에 따라 다시 재판합니다.</description>
+    <category>헌법소원</category>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>지역주택조합 탈퇴와 분담금 반환 : 안심보장증서로 이겨도 신탁사가 돈을 주지 않을 수 있습니다</title>
     <link>https://dk-lawyer.co.kr/columns/jiyeok-jutaek-johap-talthoe.html</link>
@@ -237,14 +245,6 @@
     <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/sanggan-sonhaebaesang.html</guid>
     <description>배우자의 부정행위 상대방(상간녀·상간남)에게는 위자료를 청구할 수 있지만, 상대방이 기혼 사실을 몰랐거나 이미 혼인이 파탄된 뒤였다면 패소합니다. 반대로 기혼 사실을 속이고 교제한 사람에게는 그 상대방이 손해배상을 청구할 수 있습니다. 두 소송 모두 소 제기 전에 내용증명을 통한 합의로 먼저 풀 수 있습니다.</description>
     <category>손해배상</category>
-    <pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
-  </item>
-  <item>
-    <title>전세사기·깡통전세 대응 순서 : 임차권등기명령, 보증금반환소송, 고소, 2026년 최소보상제</title>
-    <link>https://dk-lawyer.co.kr/columns/jeonse-sagi-daeeung.html</link>
-    <guid isPermaLink="true">https://dk-lawyer.co.kr/columns/jeonse-sagi-daeeung.html</guid>
-    <description>등기부로 깡통전세 여부를 확인하고, 임차권등기명령과 전세보증금반환소송으로 권리를 지키며, 고소로 가담자 전원에게 책임을 묻는 순서입니다. 2026년 11월 13일부터는 전세사기특별법 시행령 개정으로 피해자에게 보증금의 3분의 1이 최소 보장됩니다.</description>
-    <category>부동산</category>
     <pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
   </item>
 </channel>
