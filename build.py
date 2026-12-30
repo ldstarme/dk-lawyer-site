@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """columns/src/*.md -> columns/<slug>.html, columns/index.html, index.html 최근 칼럼, sitemap.xml
-frontmatter: title, slug, date(최초 작성), updated(갱신), category, summary, original(네이버 원문 URL, 선택), bio(글쓴이 소개 추가 한 줄, 선택)
+frontmatter: title, slug, date(최초 작성), updated(갱신), category, summary, original(네이버 원문 URL, 선택), bio(글쓴이 소개 추가 한 줄, 선택), image(공유 미리보기 이미지, 선택)
 """
 import re, glob, os, json, html, datetime
 import markdown
@@ -159,6 +159,7 @@ def render_post(p, posts=()):
         "author": {"@type": "Person", "name": "이동규", "jobTitle": "변호사", "url": SITE + "/"},
         "publisher": {"@type": "Organization", "name": "이동규 변호사의 기록"},
         "mainEntityOfPage": url, "inLanguage": "ko",
+        **({"image": SITE + p["image"]} if p.get("image") else {}),
     }, ensure_ascii=False)
     meta_line = f"{p['category']} · 작성 {kdate(p['date'])}"
     if p.get("updated") and p["updated"] != p["date"]:
@@ -166,6 +167,8 @@ def render_post(p, posts=()):
     orig = f'<br>원문은 <a href="{p["original"]}" target="_blank" rel="noopener">네이버 블로그</a>에 {kdate(p["date"])} 처음 올렸고, 이 글은 현행 법령·판례에 맞게 고쳐 쓴 것입니다.' if p.get("original") else ""
     out = HEAD.format(title=html.escape(p["title"]), desc=html.escape(p["summary"]), url=url, ld=ld,
                       on_home="", on_col=' class="on"', on_cases="", on_contact="")
+    if p.get("image"):
+        out = out.replace('<meta property="og:type" content="article">', f'<meta property="og:type" content="article">\n<meta property="og:image" content="{SITE}{p["image"]}">\n<meta property="og:image:width" content="1080">\n<meta property="og:image:height" content="1080">', 1)
     out += f"""<article class="article">
   <div class="meta">{meta_line}</div>
   <h1>{html.escape(p['title'])}</h1>
